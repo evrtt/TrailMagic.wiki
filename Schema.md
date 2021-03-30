@@ -22,7 +22,7 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
-## trail
+## `trail`
 
 | **Column Name**    | data type | details                         |
 |------------------|-----------|---------------------------------|
@@ -36,9 +36,14 @@
 | `created_at`     | datetime  | not null                        |
 | `updated_at`     | datetime  | not null                        |
 
-## waypoint
+## `map data`
 
-## trip_review
 
-## comment
+## `waypoint`
+
+## `trip_review`
+
+## `comment`
+
+
 
