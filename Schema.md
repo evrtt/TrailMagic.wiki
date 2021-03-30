@@ -57,7 +57,7 @@ A `trail` is a trail guide with a description, a difficulty rating, the trails l
 * `map_id` references `map`
 ***
 
-## trail_save
+## `trail_save`
 A `trail_save` is an association between a `user` and a `trail` indicating that the `user` has saved the `trail`
 | **column name** | data type | details               |
 |-----------------|-----------|-----------------------|
