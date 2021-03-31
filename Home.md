@@ -1,1 +1,1 @@
-Welcome to the RoamReady wiki!
+Welcome to the TrailMagic wiki!
