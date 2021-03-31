@@ -41,7 +41,8 @@ A `trail` is a trail guide with a description, a difficulty rating, the trails l
 | `id`             | integer   | not null, primary key           |
 | `title`          | string    | not null, indexed               |
 | `locale_id`      | integer   | not null, indexed               |
-| `trail_coords`   | integer   | not null                        |
+| `lat`            | float     | not null                        |
+| `long`           | float     | not null                        |
 | `difficulty`     | string    | in ["hard", "moderate", "easy"] |
 | `length`         | float     | not null                        |
 | `description`    | text      | not null                        |
