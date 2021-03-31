@@ -18,12 +18,12 @@
 * Waypoints will be visible as icons on maps and can be seen/read upon click
 * All users can see all waypoints on all maps
 
-### 5. Add trip reports (04/14/2021 --> 2 Days)
-* Logged in users can add, edit and delete trip reports for completed trails
-* Logged in users can link waypoints to their trip reports
-* Trip reports are associated with a trail guide
-* Logged in users can create multiple trip reports for the same trail guide
-* All users can read all trip reports
+### 5. Trail Reviews (04/14/2021 --> 2 Days)
+* Logged in users can add, edit and delete reviews of trails
+* Logged in users can link waypoints, their own or those of others, to their reviews
+* Reviews are associated with a trail guide
+* Logged in users can create multiple reviews for the same trail guide
+* All users can read all reviews
 
 ### 6. Comments (04/15/2021 --> 1 Day)
 * Logged in users can leave comments on trip reports
