@@ -1,3 +1,5 @@
+```javascript
+
 {
   entities: {
     locale: {
@@ -107,3 +109,5 @@
   }, 
   session: { currentUserId: 2096 }
 }
+
+```
