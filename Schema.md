@@ -78,7 +78,8 @@ A `waypoint` is a location along a `trail_route` that contains some text and or 
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
 | `lat`           | float     | not null              |
-| `trail_route_id`| integer   | not null, indexed     |
+| `long`          | float     | not null              |
+| `trail_id`      | integer   | not null, indexed     |
 | `body`          | text      | not null              |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
@@ -94,12 +95,12 @@ A `review` is a body of text that a user can leave on a `trail`'s page describin
 | `id`            | integer   | not null, primary key |
 | `body`          | text      | not null              |
 | `rating`        | ingeger   |                       | 
-| `user_id`       | integer   | not null, indexed     |
+| `author_id`     | integer   | not null, indexed     |
 | `trail_id`      | integer   | not null, indexed     |
 | `created_at`    | datetime  | not null              |
 | `updated_at`    | datetime  | not null              |
-* `user_id` references `user`
-* index on `user`
+* `author_id` references `user`
+* index on `author_id`
 * `trail_id` references `trail`
 * index on `trail_id`
 * `rating` is optional
@@ -113,16 +114,16 @@ A `comment` is a body of text that a `user` can write in response to a `review` 
 |------------------|-----------|-----------------------|
 | `id`             | integer   | not null, primary key |
 | `body`           | text      | not null              |
-| `user_id`        | integer   | not null, indexed     |
+| `author_id`      | integer   | not null, indexed     |
 | `waypoint_id`    | integer   | indexed               |
 | `trip_report_id` | integer   | indexed               |
 | `created_at`     | datetime  | not null              |
 | `updated_at`     | datetime  | not null              |
-* `user_id` references `user`
-* index on `user_id`
+* `author_id` references `user`
+* index on `author_id`
 * `waypoint_id` references `waypoint`
 * index on `waypoint_id`
-* `trip_report_id` references `trip_report`
-* index on `trip_report_id`
-* comment can either belong to a `trip_report` or a `waypoint_id`
+* `review_id` references `review`
+* index on `review_id`
+* comment can either belong to a `review` or a `waypoint_id`
 
