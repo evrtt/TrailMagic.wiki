@@ -101,7 +101,7 @@
     }
   },
   ui: {
-
+    loginModal: true
   },
   errors: {
     login: ["trailname cannot be blank"],
