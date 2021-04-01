@@ -21,6 +21,8 @@
 * `/locale/:localeId`
      * `localeIndex`
          * `trailItem`
+     * `mapboxElement`
+         * `trailLocation`
 
 ***
 
