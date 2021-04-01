@@ -26,6 +26,11 @@
 
 * `/trail/:trailId`
      * `trailComponent`
+          * `reviewIndex`
+              * `reviewItem`
+                 * `commentIndex`
+                    * `commentItem`
+                 * `commentForm`
           * `mapboxElement`
                * `waypointItem`
 
@@ -37,11 +42,5 @@
 
 ***
 
-* `/login`
-     * `SessionForm`
-* `/signup`
-     * `SessionForm`
-* `/search`
-     * `SearchForm`
-* `/trail/:trailId`
-     * `trailComponent`
+* `/trail/:trailId/review/new`
+     * `reviewForm`
