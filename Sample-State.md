@@ -6,7 +6,7 @@
       4: {
         id: 4,
         title: "Quandary Peak Trail",
-        trail
+        routeCoords: [["39.44008", "-105.37480"], ["39.44009", "-105.37482"], ... , ["39.44112", "-105.37308"]]
         difficulty: "Hard",
         length: 6.2,
         description: "One of Colorado's easiest, most accessible and most popular 14'rs, 
