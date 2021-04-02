@@ -19,30 +19,14 @@
 * index on `session_token` with `unique: true`
 ***
 
-
-## `locale`
-A `locale` is a searchable location where one or more `trail`s can be found
-
-| **column name** | data type | details                   |
-|---------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `locale`      | string    | not null, indexed, unique |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
-* index on `locale` with `unique: true`
-***
-
-
 ## `trail`
-A `trail` is a trail guide with a description, a difficulty rating, the trails length, a trails estimated completion time, and a map of the `trail_route`
+A `trail` is a trail guide with a description, a difficulty rating, the trails length, a trails estimated completion time, and a map displaying the trails route
 
 | **column name**  | data type | details                         |
 |------------------|-----------|---------------------------------|
 | `id`             | integer   | not null, primary key           |
 | `title`          | string    | not null, indexed               |
-| `locale_id`      | integer   | not null, indexed               |
-| `lat`            | float     | not null                        |
-| `long`           | float     | not null                        |
+| `route_coords`   | array     | not null                        |
 | `difficulty`     | string    | in ["hard", "moderate", "easy"] |
 | `length`         | float     | not null                        |
 | `description`    | text      | not null                        |
@@ -50,9 +34,7 @@ A `trail` is a trail guide with a description, a difficulty rating, the trails l
 | `created_at`     | datetime  | not null                        |
 | `updated_at`     | datetime  | not null                        |
 * index on `title`
-* `locale_id` references `locale`
-* index on `locale_id`
-* `map_id` references `map`
+
 ***
 
 ## `trail_save`
@@ -106,24 +88,4 @@ A `review` is a body of text that a user can leave on a `trail`'s page describin
 * `rating` is optional
 
 ***
-
-
-## `comment`
-A `comment` is a body of text that a `user` can write in response to a `review` or a `waypoint`.
-| **column name**  | data type | details               |
-|------------------|-----------|-----------------------|
-| `id`             | integer   | not null, primary key |
-| `body`           | text      | not null              |
-| `author_id`      | integer   | not null, indexed     |
-| `waypoint_id`    | integer   | indexed               |
-| `trip_report_id` | integer   | indexed               |
-| `created_at`     | datetime  | not null              |
-| `updated_at`     | datetime  | not null              |
-* `author_id` references `user`
-* index on `author_id`
-* `waypoint_id` references `waypoint`
-* index on `waypoint_id`
-* `review_id` references `review`
-* index on `review_id`
-* comment can either belong to a `review` or a `waypoint_id`
 
