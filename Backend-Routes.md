@@ -28,3 +28,9 @@
 * `POST /api/waypoints` - creates a waypoint
 * `PATCH /api/waypoints/:id` - edit a waypoint
 * `DELETE /api/waypoints/:id` - delete a waypoint
+
+### `review`
+
+* `POST /api/reviews` - creates a review
+* `PATCH /api/reviews/:id` - edit a review
+* `DELETE /api/reviews/:id` - delete a review
