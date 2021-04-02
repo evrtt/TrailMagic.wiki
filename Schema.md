@@ -37,23 +37,6 @@ A `trail` is a trail guide with a description, a difficulty rating, the trails l
 
 ***
 
-## `trail_save`
-A `trail_save` is an association between a `user` and a `trail` indicating that the `user` has saved the `trail`
-| **column name** | data type | details               |
-|-----------------|-----------|-----------------------|
-| `id`            | integer   | not null, primary key |
-| `user_id`       | integer   | not null, indexed     |
-| `trail_id`      | integer   | not null, indexed     |
-| `completed`     | boolean   | in [true, false]      |
-| `created_at`    | datetime  | not null              |
-| `updated_at`    | datetime  | not null              |
-* `user_id` references `user`
-* index on `user_id`
-* `trail_id` references `trail`
-* index on `trail`
-* a 'user can be associated with multiple `trail`s and vice versa
-
-
 ## `waypoint`
 A `waypoint` is a location along a `trail_route` that contains some text and or photos specific to that location
 | **column name** | data type | details               |
