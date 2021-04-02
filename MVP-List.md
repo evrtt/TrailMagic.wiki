@@ -8,11 +8,11 @@
 * Users can't use certain features without logging in (saving and completing trails, trip reports, waypoints and comments)
 
 ### 3. Trail guides (04/09/2021 --> 2 Days)
-* App will have a collection of trail guides with photos, descriptions, associated locations, maps with routes and difficulties
+* App will have a collection of trail guides with photos, descriptions, maps displaying the route, and difficulties
 * BONUS - Logged in users can save, unsave and complete trails
 
 ### 4. Search for trail guides by name (04/10/2021 --> 1 Day)
-* Users can search for trails
+* Users can search for trails by name
 
 ### 5. Add, edit, delete photos to waypoints along a trail route (04/11/2021 --> 2 Days)
 * Logged in users can add, update and delete photos located at points of their choosing on trail maps
