@@ -20,40 +20,34 @@
 
 * `/signup`
      * `SessionForm`
-     * `LoginLink
+     * `LoginLink`
 
 ***
 
-* `/trails
-   *TRAILINDEXPAGE
-      * `header`
-           * `NavBar`
-              * `LoginLink`
-              * `SignUpLink`
-              * `LogoutLink`
-     * `SearchForm`
-     * `trailIndex`
-     * `trailIndexMap`
+* `/trails`
+     * TRAILINDEXPAGE
+         * `header`
+            * `NavBar`
+               * `LoginLink`
+               * `SignUpLink`
+               * `LogoutLink`
+         * `SearchForm`
+         * `trailIndex`
+         * `trailIndexMap`
      
 
 
 ***
 
 * `/trails/:trailId`
-   *TRAILSHOWPAGE
-     * `trailComponent`
+   * TRAILSHOWPAGE
+      * `trailComponent`
           * `reviewIndex`
               * `reviewItem`
-          * `mapboxElement`
-               * `waypointItem`
-
-***
-
-* `/trail/:trailId/waypoint/new`
-     * `mapboxElement`
-          * `waypointForm`
-
-***
-
-* `/trail/:trailId/review/new`
-     * `reviewForm`
+                 * `editReviewForm`
+          * `createReviewForm`
+      * `TrailMap`
+          * `waypointIndex`
+              * `waypointItem`
+                 * `editWaypointForm`
+          * `createWaypointForm`
