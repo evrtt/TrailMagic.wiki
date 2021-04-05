@@ -2,6 +2,9 @@
      * `Splash`
         * `header`
            * `NavBar`
+              * `SignInLink`
+              * `SignUpLink`
+              * `SignOutLink`
         * `SplashPhoto`
         * `SearhForm`
         * `Footer`
@@ -19,12 +22,17 @@
 
 ***
 
-* `/search`
+* `/trails
+     * `header`
+        * `NavBar`
      * `SearchForm`
+     * `trailIndex`
+     
+
 
 ***
 
-* `/trail/:trailId`
+* `/trails/:trailId`
      * `trailComponent`
           * `reviewIndex`
               * `reviewItem`
