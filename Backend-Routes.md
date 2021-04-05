@@ -19,7 +19,6 @@
 
 ### `waypoint`
 
-* `GET /api/waypoints/:id` - returns waypoint
 * `POST /api/waypoints` - creates a waypoint
 * `PATCH /api/waypoints/:id` - edit a waypoint
 * `DELETE /api/waypoints/:id` - delete a waypoint
