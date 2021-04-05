@@ -6,18 +6,19 @@
       4: {
         id: 4,
         title: "Quandary Peak Trail",
-        routeCoords: [
-                       ["39.44008", "-105.37480"], 
-                       ["39.44009", "-105.37482"], 
+        routeCoords: "[
+                       [39.44008, -105.37480], 
+                       [39.44009, -105.37482], 
                        ... , 
-                       ["39.44112", "-105.37308"]
-                     ],
+                       [39.44112, -105.37308]
+                     ]",
         difficulty: "Hard",
         length: 6.2,
         description: "One of Colorado's easiest, most accessible and most popular 14'rs, 
                       Quandary Peak is a steep 6 mile out and back trail 
                       just 20 minutes south of Breckenridge.",
         estimatedTime: 5.0,
+        photoUrls: "[urlone, urltwo, ... , urlthree]"
         waypointIds: [4, 12],
         reviewIds: [6, 15] 
       },
