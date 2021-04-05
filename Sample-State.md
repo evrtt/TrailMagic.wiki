@@ -18,7 +18,7 @@
                       Quandary Peak is a steep 6 mile out and back trail 
                       just 20 minutes south of Breckenridge.",
         estimatedTime: 5.0,
-        photoUrls: "[urlone, urltwo, ... , urlthree]"
+        photoUrls: "[urlone, urltwo, ... , urlthree]",
         waypointIds: [4, 12],
         reviewIds: [6, 15] 
       },
