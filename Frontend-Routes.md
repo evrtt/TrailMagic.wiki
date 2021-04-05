@@ -1,5 +1,5 @@
 * `/`
-     * `Splash`
+     * SPLASHPAGE
         * `header`
            * `NavBar`
               * `SignInLink`
