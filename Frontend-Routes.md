@@ -2,9 +2,9 @@
      * SPLASHPAGE
         * `header`
            * `NavBar`
-              * `SignInLink`
+              * `LoginLink`
               * `SignUpLink`
-              * `SignOutLink`
+              * `LogoutLink`
         * `SplashPhoto`
         * `SearhForm`
         * `Footer`
@@ -14,25 +14,33 @@
 
 * `/login`
      * `SessionForm`
+     * `SignUpLink`
 
 ***
 
 * `/signup`
      * `SessionForm`
+     * `LoginLink
 
 ***
 
 * `/trails
-     * `header`
-        * `NavBar`
+   *TRAILINDEXPAGE
+      * `header`
+           * `NavBar`
+              * `LoginLink`
+              * `SignUpLink`
+              * `LogoutLink`
      * `SearchForm`
      * `trailIndex`
+     * `trailIndexMap`
      
 
 
 ***
 
 * `/trails/:trailId`
+   *TRAILSHOWPAGE
      * `trailComponent`
           * `reviewIndex`
               * `reviewItem`
