@@ -1,6 +1,12 @@
 * `/`
      * `Splash`
-
+        * `header`
+           * `NavBar`
+        * `SplashPhoto`
+        * `SearhForm`
+        * `Footer`
+           * `Credits`
+           * `Personal Info`
 ***
 
 * `/login`
