@@ -7,14 +7,13 @@
 | **column name**     | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `trailname`       | string    | not null, indexed, unique |
+| `username`        | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* index on `trailname` with `unique: true`
-* index on `email` with `unique: true`
+* index on `username` with `unique: true`
 * index on `session_token` with `unique: true`
 ***
 
