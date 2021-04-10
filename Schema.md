@@ -24,7 +24,7 @@ A `trail` is a trail guide with a description, a difficulty rating, the trails l
 |------------------|-----------|---------------------------------|
 | `id`             | integer   | not null, primary key           |
 | `title`          | string    | not null, indexed               |
-| `route_coords`   | array     | not null                        |
+| `route_coords`   | string    | not null                        |
 | `difficulty`     | string    | in ["hard", "moderate", "easy"] |
 | `length`         | float     | not null                        |
 | `description`    | text      | not null                        |
