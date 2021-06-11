@@ -22,17 +22,13 @@
         waypointIds: [4, 12],
         reviewIds: [6, 15] 
       },
-      waypoints: {
+      photos: {
         4: {
           id: 4,
-          lat: 39.44010,
-          long: -105.37498,
           trail_id: 4,
         },
         12: {
           id: 12,
-          lat: 39.44016,
-          long: -105.37502,
           trail_id: 4,
         }
       },
