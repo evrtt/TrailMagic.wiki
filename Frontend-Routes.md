@@ -1,5 +1,5 @@
 * `/`
-     * SPLASHPAGE
+     * SplashPage
         * `header`
            * `NavBar`
               * `LoginLink`
@@ -25,7 +25,7 @@
 ***
 
 * `/trails`
-     * TRAILINDEXPAGE
+     * TrailIndexPage
          * `header`
             * `NavBar`
                * `LoginLink`
@@ -40,14 +40,14 @@
 ***
 
 * `/trails/:trailId`
-   * TRAILSHOWPAGE
+   * TrailShowPage
       * `trailComponent`
           * `reviewIndex`
               * `reviewItem`
                  * `editReviewForm`
           * `createReviewForm`
       * `TrailMap`
-          * `waypointIndex`
-              * `waypointItem`
-                 * `editWaypointForm`
-          * `createWaypointForm`
+      * `photoIndex`
+          * `photo`
+              * `deletePhoto`
+          * `uploadPhotoForm`
