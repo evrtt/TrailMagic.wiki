@@ -14,7 +14,7 @@
 
 ### `trail`
 
-* `GET /api/trails/` - returns relevant trails (filtered by `data`)
+* `GET /api/trails/` - returns relevant trails
 * `GET /api/trails/:id` - returns trail, associated waypoints and associated reviews
 
 ### `photo`
