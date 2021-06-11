@@ -14,14 +14,12 @@
 ### 4. Search for trail guides by name (04/10/2021 --> 1 Day)
 * Users can search for trails by name
 
-### 5. Add, edit, delete photos to waypoints along a trail route (04/11/2021 --> 2 Days)
-* Logged in users can add, update and delete photos located at points of their choosing on trail maps
-* Waypoints will be visible as icons on maps and the attached photos can be seen upon click
-* All users can see all waypoints on all maps
+### 5. Add and delete trail photos (04/11/2021 --> 2 Days)
+* Logged in users can add and delete photos of a trail
+* All users can see all photos on all maps
 
 ### 6. Trail Reviews (04/14/2021 --> 2 Days)
 * Logged in users can add, edit and delete reviews of trails
-* Logged in users can link waypoints, their own or those of others, to their reviews
 * Reviews are associated with a trail guide
 * Logged in users can create multiple reviews for the same trail guide
 * All users can read all reviews
